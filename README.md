@@ -104,3 +104,16 @@ This project integrates **sales, store features, and economic factors** to optim
 📓 Proj9_Retail_Analytics.ipynb → complete workflow (EDA, models, tests).
 
 🖥️ streamapp.py → Streamlit interface (Prediction + EDA).
+
+
+
+
+# 🚀 Future Improvements
+
+🌍 Add external data (events, competitor pricing, weather).
+
+🤖 Try ensemble stacking & advanced models (XGBoost, LightGBM).
+
+🔄 Automate retraining with new data.
+
+☁️ Cloud deployment + authentication for business use.
