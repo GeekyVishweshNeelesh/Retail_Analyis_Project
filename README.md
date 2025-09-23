@@ -11,8 +11,7 @@ An **end-to-end Integrated Retail Analytics Project** for forecasting weekly sal
 4. 📊 [Results](#results)  
 5. 🖥️ [How to Use the Streamlit App](#how-to-use-the-streamlit-app)  
 6. 📁 [Model & Code Files](#model--code-files)  
-7. 🛠️ [Requirements](#requirements)  
-8. 🚀 [Future Improvements](#future-improvements)  
+7. 🚀 [Future Improvements](#future-improvements)  
 
 ---
 
