@@ -4,17 +4,6 @@ An **end-to-end Integrated Retail Analytics Project** for forecasting weekly sal
 
 ---
 
-## 📌 Table of Contents
-1. 🎯 [Project Overview](#project-overview)  
-2. 📂 [Datasets](#datasets)  
-3. ⚙️ [Methodology](#methodology)  
-4. 📊 [Results](#results)  
-5. 🖥️ [How to Use the Streamlit App](#how-to-use-the-streamlit-app)  
-6. 📁 [Model & Code Files](#model--code-files)  
-7. 🚀 [Future Improvements](#future-improvements)  
-
----
-
 ## 🎯 Project Overview
 This project integrates **sales, store features, and economic factors** to optimize store performance.  
 
@@ -106,13 +95,3 @@ This project integrates **sales, store features, and economic factors** to optim
 
 
 
-
-# 🚀 Future Improvements
-
-🌍 Add external data (events, competitor pricing, weather).
-
-🤖 Try ensemble stacking & advanced models (XGBoost, LightGBM).
-
-🔄 Automate retraining with new data.
-
-☁️ Cloud deployment + authentication for business use.
